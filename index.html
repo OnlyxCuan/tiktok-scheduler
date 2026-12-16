@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Telegram-based tool to organize and schedule videos for authorized TikTok accounts.">
+  <title>Video Scheduler</title>
+  <style>
+    :root { color-scheme: light; --ink:#171923; --muted:#626879; --line:#e7e9ef; --accent:#e83e70; --bg:#f7f8fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+    header { background:#11131a; color:white; padding:22px 20px; }
+    nav, main, footer { width:min(920px, calc(100% - 36px)); margin:auto; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:18px; }
+    nav a { color:#fff; text-decoration:none; opacity:.9; }
+    .brand { font-weight:750; letter-spacing:.2px; }
+    .hero { padding:68px 0 46px; }
+    .eyebrow { color:var(--accent); font-weight:700; text-transform:uppercase; letter-spacing:1.4px; font-size:.78rem; }
+    h1 { font-size:clamp(2.2rem,7vw,4rem); line-height:1.08; margin:12px 0 18px; letter-spacing:-1.5px; }
+    .lead { max-width:680px; color:var(--muted); font-size:1.12rem; }
+    .panel { background:white; border:1px solid var(--line); border-radius:18px; padding:26px; margin:18px 0; box-shadow:0 8px 30px #151a2a08; }
+    h2 { margin-top:0; font-size:1.35rem; }
+    .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; }
+    .feature { border:1px solid var(--line); border-radius:14px; padding:18px; }
+    .feature h3 { margin:0 0 7px; font-size:1rem; }
+    .feature p, .muted { color:var(--muted); margin:0; }
+    a { color:#b82555; }
+    footer { padding:28px 0 42px; color:var(--muted); font-size:.92rem; }
+    footer a { margin-right:16px; }
+  </style>
+</head>
+<body>
+<header><nav><a class="brand" href="index.html">Video Scheduler</a><a href="#about">About</a></nav></header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">Telegram workflow tool</div>
+    <h1>Plan your videos.<br>Manage your publishing.</h1>
+    <p class="lead">Video Scheduler is a tool in development that helps an account owner organize video files, captions, and planned publishing times through a Telegram-based workflow.</p>
+  </section>
+  <section class="panel" id="about">
+    <h2>What the service is designed to do</h2>
+    <div class="features">
+      <article class="feature"><h3>Receive videos</h3><p>Send video files to a connected Telegram bot for organization.</p></article>
+      <article class="feature"><h3>Prepare captions</h3><p>Keep video descriptions and publishing details together.</p></article>
+      <article class="feature"><h3>Plan schedules</h3><p>Organize intended publishing dates and times.</p></article>
+      <article class="feature"><h3>Track status</h3><p>View processing and publishing status where supported.</p></article>
+    </div>
+  </section>
+  <section class="panel">
+    <h2>TikTok integration</h2>
+    <p class="muted">Any TikTok connection is subject to user authorization, API availability, and TikTok approval. This website is not affiliated with or endorsed by TikTok. No publishing capability is promised until the relevant access has been approved and tested.</p>
+  </section>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a>
+  <a href="terms.html">Terms of Service</a>
+  <p>Contact: <strong>[ADD YOUR CONTACT EMAIL]</strong></p>
+  <p>© 2026 Video Scheduler</p>
+</footer>
+</body>
+</html>
